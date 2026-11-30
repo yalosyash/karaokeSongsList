@@ -7,6 +7,13 @@
   }
 }
 
+@media (width > 900px) {
+  .detail-inner {
+    /* Оставляем место для панели темы и кнопок под видео. */
+    max-width: max(544px, calc((100dvh - 180px) * 16 / 9 + 24px));
+  }
+}
+
 @media (max-width: 900px) {
   body {
     overflow: hidden;
