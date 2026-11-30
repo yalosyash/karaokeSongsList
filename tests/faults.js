@@ -30,8 +30,8 @@ export const faults = {
   },
   random: {
     file: "src/features/actions.js",
-    from: "if (list.length > 1 && pick.id === state.currentId)",
-    to: "if (false)",
+    from: "list.length > 1 ? list.filter((song) => song.id !== state.currentId) : list",
+    to: "list",
     suite: "scenarios",
     assertion: "случайная песня не повторяется",
   },
