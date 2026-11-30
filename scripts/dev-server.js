@@ -4,10 +4,50 @@
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
+import { spawn } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const port = process.env.PORT === undefined ? 4173 : Number(process.env.PORT);
+
+if (process.argv.includes("--watch-catalog")) {
+  const catalogInputs = new Set(["songs.json", "lyrics.json", "embeds.json"]);
+  const buildScript = path.join(root, "scripts", "build-catalog.js");
+  let debounce;
+  let building = false;
+  let pending = false;
+
+  function rebuild() {
+    if (building || !pending) return;
+    pending = false;
+    building = true;
+
+    const child = spawn(process.execPath, [...process.execArgv, buildScript], {
+      cwd: root,
+      stdio: "inherit",
+    });
+    child.on("error", (error) => {
+      console.error("Не удалось запустить сборку каталога:", error.message);
+    });
+    child.on("close", (code) => {
+      building = false;
+      if (code !== 0) console.error("Сборка каталога завершилась с ошибкой.");
+      rebuild();
+    });
+  }
+
+  const watcher = fs.watch(path.join(root, "content"), (_, filename) => {
+    if (filename && !catalogInputs.has(filename)) return;
+    clearTimeout(debounce);
+    debounce = setTimeout(() => {
+      pending = true;
+      rebuild();
+    }, 150);
+  });
+  watcher.on("error", (error) => {
+    console.error("Не удалось отслеживать файлы каталога:", error.message);
+  });
+}
 
 const TYPES = {
   ".html": "text/html; charset=utf-8",

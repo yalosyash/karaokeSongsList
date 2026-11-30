@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "add-song": "node tools/song-import/add-song.js",
-    "start": "node scripts/dev-server.js",
+    "start": "node scripts/dev-server.js --watch-catalog",
     "build": "node scripts/build-catalog.js",
     "test": "node --test tests/logic.test.js tools/song-import/tests/*.test.js && node tests/ui.test.js",
     "test:browser": "node tests/install-browser.js",

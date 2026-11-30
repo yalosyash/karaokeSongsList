@@ -1568,7 +1568,8 @@
     "title": "Любовь спасёт мир",
     "genre": "Поп",
     "category": "Русская поп-музыка",
-    "lang": "ru"
+    "lang": "ru",
+    "alt": ["jC-5aD1j5pc"]
   },
   {
     "id": "u4rbuJueFyo",
@@ -1678,6 +1679,134 @@
     "id": "npMW1aAhTKI",
     "artist": "Катя Лель",
     "title": "Муси-пуси",
+    "genre": "Поп",
+    "category": "Русская поп-музыка",
+    "lang": "ru"
+  },
+  {
+    "id": "wJUBU69SQOg",
+    "artist": "Нюша",
+    "title": "Выше",
+    "genre": "Поп",
+    "category": "Русская поп-музыка",
+    "lang": "ru"
+  },
+  {
+    "id": "3XUqA6HpI-g",
+    "artist": "Баста",
+    "title": "Осень",
+    "genre": "Хип-хоп",
+    "category": "Русская поп-музыка",
+    "lang": "ru"
+  },
+  {
+    "id": "pUFwU4wRN38",
+    "artist": "Агата Кристи",
+    "title": "Как на войне",
+    "genre": "Рок",
+    "category": "Русский рок",
+    "lang": "ru"
+  },
+  {
+    "id": "VQpNKJo--bk",
+    "artist": "Винтаж",
+    "title": "Знак Водолея",
+    "genre": "Поп",
+    "category": "Русская поп-музыка",
+    "lang": "ru"
+  },
+  {
+    "id": "03KEX8fBLL0",
+    "artist": "Ray Charles",
+    "title": "Hit the Road Jack",
+    "genre": "Ритм-н-блюз",
+    "category": "Зарубежная музыка",
+    "lang": "en"
+  },
+  {
+    "id": "UcLIRA3LTu8",
+    "artist": "Майя Кристалинская",
+    "title": "А снег идёт",
+    "genre": "Эстрада",
+    "category": "Советская эстрада и кино",
+    "lang": "ru"
+  },
+  {
+    "id": "Ggvh50mASLc",
+    "artist": "Полина Гагарина",
+    "title": "Колыбельная",
+    "genre": "Поп",
+    "category": "Русская поп-музыка",
+    "lang": "ru"
+  },
+  {
+    "id": "JXiA-_oXIw4",
+    "artist": "Би-2",
+    "title": "Молитва",
+    "genre": "Рок",
+    "category": "Русский рок",
+    "lang": "ru"
+  },
+  {
+    "id": "qELxGX4VJH8",
+    "artist": "Леприконсы",
+    "title": "Хали-гали",
+    "genre": "Поп-рок",
+    "category": "Русский рок",
+    "lang": "ru"
+  },
+  {
+    "id": "Mdu0Fx15524",
+    "artist": "Крис Кельми",
+    "title": "Замыкая круг",
+    "genre": "Поп-рок",
+    "category": "Советская эстрада и кино",
+    "lang": "ru"
+  },
+  {
+    "id": "rDcLtXqqWwo",
+    "artist": "Баста",
+    "title": "Сансара",
+    "genre": "Хип-хоп",
+    "category": "Русская поп-музыка",
+    "lang": "ru"
+  },
+  {
+    "id": "YceDw3lpYuM",
+    "artist": "Танцы Минус",
+    "title": "Половинка",
+    "genre": "Рок",
+    "category": "Русский рок",
+    "lang": "ru"
+  },
+  {
+    "id": "y2MaguNjhHw",
+    "artist": "Москва слезам не верит",
+    "title": "Александра",
+    "genre": "Саундтрек",
+    "category": "Советская эстрада и кино",
+    "lang": "ru"
+  },
+  {
+    "id": "XYN5_DXexcQ",
+    "artist": "Анна Герман",
+    "title": "Город влюблённых людей",
+    "genre": "Эстрада",
+    "category": "Советская эстрада и кино",
+    "lang": "ru"
+  },
+  {
+    "id": "n-vPyMVVvE8",
+    "artist": "Ирония судьбы, или С лёгким паром!",
+    "title": "Никого не будет в доме",
+    "genre": "Саундтрек",
+    "category": "Советская эстрада и кино",
+    "lang": "ru"
+  },
+  {
+    "id": "I-v_LAxuNTY",
+    "artist": "Валерия",
+    "title": "Маленький принц",
     "genre": "Поп",
     "category": "Русская поп-музыка",
     "lang": "ru"
