@@ -33,7 +33,6 @@ export function initDropdowns() {
       text.textContent = option.textContent;
       const check = document.createElement("span");
       check.className = "theme-check";
-      check.textContent = "✓";
       check.setAttribute("aria-hidden", "true");
       button.append(text, check);
       menu.append(button);

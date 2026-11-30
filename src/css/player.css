@@ -144,7 +144,13 @@ html::-webkit-scrollbar-button {
   background: linear-gradient(135deg, #2d1e2b 50%, #ec8daa 50%, #ddb87a);
 }
 .theme-check {
+  box-sizing: border-box;
+  flex: 0 0 6px;
+  height: 10px;
   margin-left: auto;
+  border-bottom: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: translateY(-1px) rotate(45deg);
   visibility: hidden;
 }
 .theme-option[aria-checked="true"] .theme-check {
