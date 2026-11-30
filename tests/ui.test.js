@@ -190,8 +190,24 @@ function installHelpers() {
 }
 
 async function rowWidthSteps(page) {
-  for (const width of [1280, 1024, 390, 320]) {
+  for (const width of [1280, 1024, 921, 390, 320]) {
     await page.setViewport({ width, height: 720 });
+    check(
+      `строка песни совпадает с краями поиска при ${width}px`,
+      await page.$eval(".row", (node) => {
+        const row = node.getBoundingClientRect();
+        const search = document
+          .getElementById("search")
+          .getBoundingClientRect();
+        const list = document.getElementById("songList");
+        return (
+          Math.abs(row.left - search.left) < 1 &&
+          Math.abs(row.right - search.right) < 1 &&
+          list.scrollWidth === list.clientWidth &&
+          list.scrollHeight > list.clientHeight
+        );
+      }),
+    );
     for (const selector of [".row:not(:has(.row-ext))", ".row:has(.row-ext)"]) {
       const row = await page.$(selector);
       if (!row) continue; // Edge-case icons are also exercised with the fixed contract catalog.

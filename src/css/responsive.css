@@ -5,9 +5,6 @@
   :root {
     --list-w: 350px;
   }
-  .detail-inner {
-    padding: 8px 18px 12px;
-  }
 }
 
 @media (max-width: 900px) {
@@ -28,11 +25,6 @@
     z-index: 10;
     background: var(--sidebar-bg);
   }
-  /* compact header so more songs fit on a phone */
-  .pane-head {
-    padding: 8px 12px 6px;
-    gap: 8px;
-  }
   .brand-name {
     font-size: 15px;
   }
@@ -50,10 +42,6 @@
     overflow-y: auto;
     /* Изолировать содержимое прокручиваемой нижней панели. */
     isolation: isolate;
-  }
-  .detail-inner {
-    padding: 8px 12px 10px;
-    gap: 12px;
   }
   .now {
     flex-wrap: wrap;

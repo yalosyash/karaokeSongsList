@@ -86,12 +86,20 @@
               aria-label="Поиск песен"
             />
             <button
-              class="search-clear"
+              class="icon-btn sm search-clear"
               id="searchClear"
               aria-label="Очистить поиск"
               hidden
             >
-              ×
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path
+                  d="M3 3l10 10M13 3 3 13"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
             </button>
           </div>
 
@@ -154,7 +162,7 @@
         <div class="list-empty" id="listEmpty" hidden>
           <div class="le-ico">🔍</div>
           <p>Ничего не нашлось</p>
-          <button class="ghost-btn" id="resetFilters2">Сбросить фильтры</button>
+          <button class="chip" id="resetFilters2">Сбросить фильтры</button>
         </div>
       </aside>
 
