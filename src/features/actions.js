@@ -13,10 +13,9 @@ export function pickRandomSong() {
   const list = currentList();
   if (!list.length) return;
 
-  let pick = list[Math.floor(Math.random() * list.length)];
-  if (list.length > 1 && pick.id === state.currentId) {
-    pick = list[(list.indexOf(pick) + 1) % list.length];
-  }
+  const candidates =
+    list.length > 1 ? list.filter((song) => song.id !== state.currentId) : list;
+  const pick = candidates[Math.floor(Math.random() * candidates.length)];
 
   selectSong(pick.id);
   scrollToRow(pick.id);
