@@ -243,6 +243,12 @@ https://www.youtube.com/watch?v=jlbxk6-F2r4
 https://www.youtube.com/watch?v=KDSEk3KiYjg
 https://www.youtube.com/watch?v=RvCF3-H24dM
 https://www.youtube.com/watch?v=sUKw1Smtd-U
+https://www.youtube.com/watch?v=gY3cwu2GtQw
+https://www.youtube.com/watch?v=pbFcnG37LcQ
+https://www.youtube.com/watch?v=1_hTeMb1rI4
+https://www.youtube.com/watch?v=WE6rheASsdc
+https://www.youtube.com/watch?v=pjwZrBHn4Ew
+
 
 не добавлены и не реализованы видео с вк
 https://vkvideo.ru/video-209409497_456258404

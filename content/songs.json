@@ -1915,5 +1915,45 @@
     "genre": "Поп",
     "category": "Русская поп-музыка",
     "lang": "ru"
+  },
+  {
+    "id": "gY3cwu2GtQw",
+    "artist": "Britney Spears",
+    "title": "Toxic",
+    "genre": "Джаз",
+    "category": "Зарубежная музыка",
+    "lang": "en"
+  },
+  {
+    "id": "pbFcnG37LcQ",
+    "artist": "Frank Sinatra",
+    "title": "Fly Me to the Moon",
+    "genre": "Джаз",
+    "category": "Зарубежная музыка",
+    "lang": "en"
+  },
+  {
+    "id": "1_hTeMb1rI4",
+    "artist": "Александр Барыкин",
+    "title": "Букет",
+    "genre": "Эстрада",
+    "category": "Советская эстрада и кино",
+    "lang": "ru"
+  },
+  {
+    "id": "WE6rheASsdc",
+    "artist": "Eurythmics",
+    "title": "Sweet Dreams (Are Made of This)",
+    "genre": "Джаз",
+    "category": "Зарубежная музыка",
+    "lang": "en"
+  },
+  {
+    "id": "pjwZrBHn4Ew",
+    "artist": "Алла Пугачёва",
+    "title": "Айсберг",
+    "genre": "Эстрада",
+    "category": "Советская эстрада и кино",
+    "lang": "ru"
   }
 ]
