@@ -1617,7 +1617,8 @@
     "title": "Не оставляй меня, любимый!",
     "genre": "Поп",
     "category": "Русская поп-музыка",
-    "lang": "ru"
+    "lang": "ru",
+    "alt": ["sUKw1Smtd-U"]
   },
   {
     "id": "zQaF0ndD2VI",
@@ -1807,6 +1808,110 @@
     "id": "I-v_LAxuNTY",
     "artist": "Валерия",
     "title": "Маленький принц",
+    "genre": "Поп",
+    "category": "Русская поп-музыка",
+    "lang": "ru"
+  },
+  {
+    "id": "KzUjuJgvxbE",
+    "artist": "Юлианна Караулова",
+    "title": "Внеорбитные",
+    "genre": "Поп",
+    "category": "Русская поп-музыка",
+    "lang": "ru"
+  },
+  {
+    "id": "4xOxL1ZlJto",
+    "artist": "Open Kids",
+    "title": "Кажется",
+    "genre": "Поп",
+    "category": "Русская поп-музыка",
+    "lang": "ru"
+  },
+  {
+    "id": "3_IIjVyxs8Q",
+    "artist": "Кукрыниксы",
+    "title": "Это не беда",
+    "genre": "Рок",
+    "category": "Русский рок",
+    "lang": "ru"
+  },
+  {
+    "id": "J_qruw-MSp8",
+    "artist": "Король и Шут",
+    "title": "Марионетки",
+    "genre": "Панк-рок",
+    "category": "Русский рок",
+    "lang": "ru"
+  },
+  {
+    "id": "6M_a-L3o_tg",
+    "artist": "Король и Шут",
+    "title": "Камнем по голове",
+    "genre": "Панк-рок",
+    "category": "Русский рок",
+    "lang": "ru"
+  },
+  {
+    "id": "qvoJ8k5UFhw",
+    "artist": "DJ Дождик",
+    "title": "Почему же",
+    "genre": "Электроника",
+    "category": "Русская поп-музыка",
+    "lang": "ru"
+  },
+  {
+    "id": "gKjIiaAXfDs",
+    "artist": "The Police",
+    "title": "Every Breath You Take",
+    "genre": "Поп-рок",
+    "category": "Зарубежная музыка",
+    "lang": "en"
+  },
+  {
+    "id": "8XhEG7MtG00",
+    "artist": "Linkin Park",
+    "title": "Numb",
+    "genre": "Ню-метал",
+    "category": "Зарубежная музыка",
+    "lang": "en"
+  },
+  {
+    "id": "oJcci5BT9kM",
+    "artist": "Linkin Park",
+    "title": "In the End",
+    "genre": "Ню-метал",
+    "category": "Зарубежная музыка",
+    "lang": "en"
+  },
+  {
+    "id": "7SvkX5F9Dyw",
+    "artist": "Ирина Аллегрова",
+    "title": "С днём рождения",
+    "genre": "Поп",
+    "category": "Русская поп-музыка",
+    "lang": "ru"
+  },
+  {
+    "id": "jlbxk6-F2r4",
+    "artist": "Чай вдвоём",
+    "title": "День рожденья",
+    "genre": "Поп",
+    "category": "Русская поп-музыка",
+    "lang": "ru"
+  },
+  {
+    "id": "KDSEk3KiYjg",
+    "artist": "Цветы",
+    "title": "Мы желаем счастья вам",
+    "genre": "Эстрада",
+    "category": "Советская эстрада и кино",
+    "lang": "ru"
+  },
+  {
+    "id": "RvCF3-H24dM",
+    "artist": "Комбинация",
+    "title": "Russian Girls",
     "genre": "Поп",
     "category": "Русская поп-музыка",
     "lang": "ru"

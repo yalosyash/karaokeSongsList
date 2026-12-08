@@ -228,6 +228,21 @@ https://www.youtube.com/watch?v=XYN5_DXexcQ
 https://www.youtube.com/watch?v=jC-5aD1j5pc
 https://www.youtube.com/watch?v=n-vPyMVVvE8
 https://www.youtube.com/watch?v=I-v_LAxuNTY
+https://www.youtube.com/watch?v=KzUjuJgvxbE
+https://www.youtube.com/watch?v=4xOxL1ZlJto
+https://www.youtube.com/watch?v=3_IIjVyxs8Q
+https://www.youtube.com/watch?v=aotF-EJ-PoM
+https://www.youtube.com/watch?v=J_qruw-MSp8
+https://www.youtube.com/watch?v=6M_a-L3o_tg
+https://www.youtube.com/watch?v=qvoJ8k5UFhw
+https://www.youtube.com/watch?v=gKjIiaAXfDs
+https://www.youtube.com/watch?v=8XhEG7MtG00
+https://www.youtube.com/watch?v=oJcci5BT9kM
+https://www.youtube.com/watch?v=7SvkX5F9Dyw
+https://www.youtube.com/watch?v=jlbxk6-F2r4
+https://www.youtube.com/watch?v=KDSEk3KiYjg
+https://www.youtube.com/watch?v=RvCF3-H24dM
+https://www.youtube.com/watch?v=sUKw1Smtd-U
 
 не добавлены и не реализованы видео с вк
 https://vkvideo.ru/video-209409497_456258404
